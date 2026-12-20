@@ -1,0 +1,79 @@
+soft_turn_on:
+  name: Tænd lys blødt
+  description: Tænder én eller flere lamper med central eller valgfri fade-ind tid.
+  fields:
+    entity_id:
+      name: Lamper
+      description: En eller flere lys-entiteter der skal tændes blødt.
+      required: true
+      selector:
+        entity:
+          domain: light
+          multiple: true
+    brightness_pct:
+      name: Lysstyrke (%)
+      description: Valgfri mål-lysstyrke i procent (1-100).
+      required: false
+      selector:
+        number:
+          min: 1
+          max: 100
+          unit_of_measurement: "%"
+    transition:
+      name: Overgangstid (sekunder)
+      description: Valgfri fade-tid i sekunder. Udelades for at bruge husets standard fade-tænd.
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 60
+          step: 0.1
+          unit_of_measurement: s
+
+soft_turn_off:
+  name: Sluk lys blødt
+  description: Slukker én eller flere lamper med central eller valgfri fade-ud tid.
+  fields:
+    entity_id:
+      name: Lamper
+      description: En eller flere lys-entiteter der skal slukkes blødt.
+      required: true
+      selector:
+        entity:
+          domain: light
+          multiple: true
+    transition:
+      name: Overgangstid (sekunder)
+      description: Valgfri fade-tid i sekunder. Udelades for at bruge husets standard fade-sluk.
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 60
+          step: 0.1
+          unit_of_measurement: s
+
+set_mode:
+  name: Skift rumtilstand
+  description: Skifter tilstanden for et rum til normal, filmlys eller sovetilstand.
+  fields:
+    room:
+      name: Rum
+      description: Rummets ID (slug) eller navn. Kan udelades hvis kun ét rum er konfigureret.
+      required: false
+      example: stue
+      selector:
+        text:
+    mode:
+      name: Tilstand
+      description: Den ønskede tilstand for rummet.
+      required: true
+      selector:
+        select:
+          options:
+            - label: Normal
+              value: normal
+            - label: Filmlys
+              value: filmlys
+            - label: Sovetilstand
+              value: sovetilstand

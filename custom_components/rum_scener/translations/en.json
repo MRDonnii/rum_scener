@@ -1,0 +1,138 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Room Scenes & Light Fade",
+        "description": "Configure house-wide light fade defaults and your first room for cinema and sleep modes. More rooms can be added later via Configure.",
+        "data": {
+          "room_name": "Room name",
+          "main_lights": "Main lights (turned off during cinema and sleep)",
+          "ambient_lights": "Ambient / accent lights",
+          "media_player": "TV / media player (optional)",
+          "presence_automation": "Presence automation to pause (optional)",
+          "auto_filmlys": "Enable cinema lighting automatically on playback",
+          "fade_taend": "Default fade-in (seconds)",
+          "fade_sluk": "Default fade-out (seconds)",
+          "film_lysstyrke": "Cinema brightness (%)",
+          "sove_lysstyrke": "Sleep brightness (%)"
+        }
+      }
+    },
+    "error": {
+      "invalid_room_name": "Please enter a valid room name."
+    },
+    "abort": {
+      "single_instance_allowed": "Only a single instance of Room Scenes & Light Fade is allowed."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Room Scenes & Light Fade",
+        "description": "Adjust global fade times or manage rooms.",
+        "menu_options": {
+          "global": "Global light fade settings",
+          "add_room": "Add room",
+          "edit_room": "Edit room",
+          "remove_room": "Remove room"
+        }
+      },
+      "global": {
+        "title": "Global light fade settings",
+        "description": "Set default transition durations across the home.",
+        "data": {
+          "fade_taend": "Default fade-in (seconds)",
+          "fade_sluk": "Default fade-out (seconds)"
+        }
+      },
+      "add_room": {
+        "title": "Add room",
+        "description": "Configure lights, media player, and scenes for a new room.",
+        "data": {
+          "room_name": "Room name",
+          "main_lights": "Main lights (turned off during cinema and sleep)",
+          "ambient_lights": "Ambient / accent lights",
+          "media_player": "TV / media player (optional)",
+          "presence_automation": "Presence automation to pause (optional)",
+          "auto_filmlys": "Enable cinema lighting automatically on playback",
+          "film_lysstyrke": "Cinema brightness (%)",
+          "sove_lysstyrke": "Sleep brightness (%)"
+        }
+      },
+      "edit_room": {
+        "title": "Edit room",
+        "description": "Select the room to edit.",
+        "data": {
+          "room_id": "Room"
+        }
+      },
+      "edit_room_form": {
+        "title": "Edit room settings",
+        "description": "Update lights, TV, and brightness levels for the room.",
+        "data": {
+          "room_name": "Room name",
+          "main_lights": "Main lights (turned off during cinema and sleep)",
+          "ambient_lights": "Ambient / accent lights",
+          "media_player": "TV / media player (optional)",
+          "presence_automation": "Presence automation to pause (optional)",
+          "auto_filmlys": "Enable cinema lighting automatically on playback",
+          "film_lysstyrke": "Cinema brightness (%)",
+          "sove_lysstyrke": "Sleep brightness (%)"
+        }
+      },
+      "remove_room": {
+        "title": "Remove room",
+        "description": "Select a room to remove from the integration.",
+        "data": {
+          "room_id": "Room"
+        }
+      }
+    },
+    "error": {
+      "invalid_room_name": "Please enter a valid room name."
+    },
+    "abort": {
+      "no_rooms": "No rooms are configured.",
+      "room_not_found": "The selected room was not found."
+    }
+  },
+  "entity": {
+    "switch": {
+      "filmlys": {
+        "name": "Cinema lighting"
+      },
+      "sovetilstand": {
+        "name": "Sleep mode"
+      },
+      "auto_filmlys": {
+        "name": "Auto cinema lighting on playback"
+      }
+    },
+    "number": {
+      "fade_taend": {
+        "name": "Fade-in"
+      },
+      "fade_sluk": {
+        "name": "Fade-out"
+      },
+      "film_lysstyrke": {
+        "name": "Cinema brightness"
+      }
+    },
+    "sensor": {
+      "aktiv_tilstand": {
+        "name": "Active mode",
+        "state": {
+          "normal": "Normal",
+          "filmlys": "Cinema",
+          "sovetilstand": "Sleep"
+        }
+      }
+    },
+    "button": {
+      "normal": {
+        "name": "Normal mode"
+      }
+    }
+  }
+}

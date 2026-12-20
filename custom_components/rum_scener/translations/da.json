@@ -1,0 +1,138 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Rum-Scener & Lys-Fade",
+        "description": "Opsæt husets centrale lys-fade og dit første rum til Filmlys og Sovetilstand. Flere rum kan tilføjes bagefter under Konfigurér.",
+        "data": {
+          "room_name": "Rumnavn",
+          "main_lights": "Hovedlys (slukkes ved film og søvn)",
+          "ambient_lights": "Hyggelys / ambient-lamper",
+          "media_player": "TV / medieafspiller (valgfri)",
+          "presence_automation": "Presence-automation der pauses (valgfri)",
+          "auto_filmlys": "Aktivér Filmlys automatisk ved TV-afspilning",
+          "fade_taend": "Standard fade-tænd (sekunder)",
+          "fade_sluk": "Standard fade-sluk (sekunder)",
+          "film_lysstyrke": "Film-lysstyrke (%)",
+          "sove_lysstyrke": "Sove-lysstyrke (%)"
+        }
+      }
+    },
+    "error": {
+      "invalid_room_name": "Angiv et gyldigt rumnavn."
+    },
+    "abort": {
+      "single_instance_allowed": "Der kan kun oprettes én instans af Rum-Scener & Lys-Fade."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Rum-Scener & Lys-Fade",
+        "description": "Justér globale fade-tider eller administrér rum.",
+        "menu_options": {
+          "global": "Globale lys-fade indstillinger",
+          "add_room": "Tilføj rum",
+          "edit_room": "Redigér rum",
+          "remove_room": "Fjern rum"
+        }
+      },
+      "global": {
+        "title": "Globale lys-fade indstillinger",
+        "description": "Angiv standard overgangstider for hele huset.",
+        "data": {
+          "fade_taend": "Standard fade-tænd (sekunder)",
+          "fade_sluk": "Standard fade-sluk (sekunder)"
+        }
+      },
+      "add_room": {
+        "title": "Tilføj rum",
+        "description": "Konfigurér lys, medieafspiller og scener for et nyt rum.",
+        "data": {
+          "room_name": "Rumnavn",
+          "main_lights": "Hovedlys (slukkes ved film og søvn)",
+          "ambient_lights": "Hyggelys / ambient-lamper",
+          "media_player": "TV / medieafspiller (valgfri)",
+          "presence_automation": "Presence-automation der pauses (valgfri)",
+          "auto_filmlys": "Aktivér Filmlys automatisk ved TV-afspilning",
+          "film_lysstyrke": "Film-lysstyrke (%)",
+          "sove_lysstyrke": "Sove-lysstyrke (%)"
+        }
+      },
+      "edit_room": {
+        "title": "Redigér rum",
+        "description": "Vælg hvilket rum du vil redigere.",
+        "data": {
+          "room_id": "Rum"
+        }
+      },
+      "edit_room_form": {
+        "title": "Redigér rumindstillinger",
+        "description": "Opdatér lys, TV og lysstyrker for rummet.",
+        "data": {
+          "room_name": "Rumnavn",
+          "main_lights": "Hovedlys (slukkes ved film og søvn)",
+          "ambient_lights": "Hyggelys / ambient-lamper",
+          "media_player": "TV / medieafspiller (valgfri)",
+          "presence_automation": "Presence-automation der pauses (valgfri)",
+          "auto_filmlys": "Aktivér Filmlys automatisk ved TV-afspilning",
+          "film_lysstyrke": "Film-lysstyrke (%)",
+          "sove_lysstyrke": "Sove-lysstyrke (%)"
+        }
+      },
+      "remove_room": {
+        "title": "Fjern rum",
+        "description": "Vælg et rum der skal fjernes fra integrationen.",
+        "data": {
+          "room_id": "Rum"
+        }
+      }
+    },
+    "error": {
+      "invalid_room_name": "Angiv et gyldigt rumnavn."
+    },
+    "abort": {
+      "no_rooms": "Der er ingen konfigurerede rum.",
+      "room_not_found": "Det valgte rum blev ikke fundet."
+    }
+  },
+  "entity": {
+    "switch": {
+      "filmlys": {
+        "name": "Filmlys"
+      },
+      "sovetilstand": {
+        "name": "Sovetilstand"
+      },
+      "auto_filmlys": {
+        "name": "Auto-filmlys ved afspilning"
+      }
+    },
+    "number": {
+      "fade_taend": {
+        "name": "Fade-tænd"
+      },
+      "fade_sluk": {
+        "name": "Fade-sluk"
+      },
+      "film_lysstyrke": {
+        "name": "Film-lysstyrke"
+      }
+    },
+    "sensor": {
+      "aktiv_tilstand": {
+        "name": "Aktiv tilstand",
+        "state": {
+          "normal": "Normal",
+          "filmlys": "Filmlys",
+          "sovetilstand": "Sovetilstand"
+        }
+      }
+    },
+    "button": {
+      "normal": {
+        "name": "Normal tilstand"
+      }
+    }
+  }
+}

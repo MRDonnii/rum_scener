@@ -1,0 +1,19 @@
+{
+  "domain": "rum_scener",
+  "name": "Rum-Scener & Lys-Fade",
+  "after_dependencies": [
+    "automation",
+    "media_player"
+  ],
+  "codeowners": [
+    "@MRDonnii"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/MRDonnii/rum_scener",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/MRDonnii/rum_scener/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0b1"
+}
